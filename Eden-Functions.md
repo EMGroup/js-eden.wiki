@@ -40,3 +40,45 @@ A library of useful functions is provided for Eden, many of which have been port
 Returns the absolute value of the number, removing any negative sign.
 
 # <a id="acos"></a>acos(number)
+
+# <a id="asin"></a>asin(number)
+
+# <a id="atan"></a>atan(number)
+
+# <a id="ceil"></a>ceil(number)
+
+* number - Any floating point value
+
+Returns the number rounded up to the nearest integer.
+
+# <a id="cos"></a>cos(number)
+
+* number - Any floating point angle in degrees
+
+Returns the cosine of the number.
+
+# <a id="createview"></a>createView(name,type)
+
+* name - A string name to give the view
+* type - Type of view to create.
+
+Constructs a dialog view of the specified type. The types of views available can be found in the menu bar and depends upon what plugins have been loaded.
+
+# <a id="exp"></a>exp(number)
+
+* number - Any floating point or integer value
+
+Returns e to the power of number.
+
+# <a id="execute"></a>execute(script)
+
+* script - A string of Eden script.
+
+Parses and executes the string as an Eden script.
+
+# <a id="floor"></a>floor(number)
+
+* number - Any floating point value
+
+Returns the number rounded down to the nearest integer.
+
