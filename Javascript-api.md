@@ -19,3 +19,6 @@ Observables, functions and procedures are represented as JavaScript objects that
 
 ## Executing a String as a Script
 `Eden.execute(string)` will interpret the string as Eden and execute it.
+
+# Loading and Configuring Plugins
+`eden.loadPlugin(name)` will load an already installed plugin which will then make new views available. A list of available plugins can be found in `Eden.plugins` and a list of already loaded plugins can be found in `eden.plugins`. Note the upper and lower case "e" is important. Plugins sometimes have configurable options, these can be found in `eden.plugins[name]`.
