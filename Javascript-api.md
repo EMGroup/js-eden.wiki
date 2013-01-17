@@ -12,3 +12,10 @@ Observables, functions and procedures are represented as JavaScript objects that
 
 ## Changing the value of an observable
 `root.symbols["_status"].assign("New Status")` changes the value and will trigger any required dependency maintenance. Again, do not directly change `cached_value`.
+
+# Scripts
+## Using SSI to Load Scripts
+`Eden.executeFileSSI(path)` will ask to server to perform a server-side include of all scripts that might be included by the specified script. A large single script is then returned and processed locally. The benefit of this is that there are fewer requests being made to the server and few separate scripts to process.
+
+## Executing a String as a Script
+`Eden.execute(string)` will interpret the string as Eden and execute it.
