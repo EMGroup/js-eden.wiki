@@ -2,7 +2,7 @@ Basic documentation for the js-eden environment:
 
 * [First Model Tutorial](firsttut)
 * [Custom Plugins Tutorial](customplug)
-* [Eden functions](edenfuncs)
+* [Eden functions](wiki/Eden-Functions)
 * [Canvas HTML5 Plugin](canvasplug)
 * [HTML View Plugin](htmlplug)
 * [Using the Symbol Viewer](symbolviewer)
