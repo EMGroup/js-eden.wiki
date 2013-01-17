@@ -1,6 +1,6 @@
 A library of useful functions is provided for Eden, many of which have been ported over from the older tkeden tool. However, not all functions in tkeden are available here (yet) and there are many which are specific to this javascript implementation. This page documents all available functions.
 
-* abs - Absolute value
+* [abs](#abs) - Absolute value
 * acos - Arc Cosine
 * asin - Arc Sine
 * atan - Arc Tan
@@ -32,3 +32,9 @@ A library of useful functions is provided for Eden, many of which have been port
 * tan - Tangent
 * time - Get current time
 * writeln - Output status and console log
+
+# <a id="abs"></a>abs(number)
+* number - Any floating point or integer value
+Returns the absolute value of the number, removing any negative sign.
+
+# <a id="acos"></a>acos(number)
