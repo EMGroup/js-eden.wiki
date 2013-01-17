@@ -82,3 +82,39 @@ Parses and executes the string as an Eden script.
 
 Returns the number rounded down to the nearest integer.
 
+# <a id="forget"></a>forget(observable)
+
+* observable - String of observable name.
+
+Deletes the specified observable from the symbol table.
+
+# <a id="hideview"></a>hideView(name)
+
+* name - Name of the view dialog.
+
+Hides the named view dialog. Can be shown again either using showView or using the menu bar.
+
+# <a id="html"></a>html([name], html)
+
+* [name] - Optional name of html view dialog, if more than one exists.
+* html - A string of HTML code
+
+Requires the HTML view plugin to be loaded. Will update the html content of a html view dialog.
+
+# <a id="include"></a>include(file)
+
+* file - File name of script.
+
+Loads an Eden script file from the server. The file must be on the same server as js-eden. This is a blocking load so will be slow, see includeSSI for a non-blocking and faster loading mechanism.
+
+# <a id="includecss"></a>include_css(file)
+
+* file - File name of CSS code.
+
+Loads CSS into the current session. The CSS file can be any URL, it is not restricted to the local server.
+
+# <a id="includejs"></a>include_js(file)
+
+* file - File name of Javascript code.
+
+Loads Javascript into the current session. The JS file can be any URL.
