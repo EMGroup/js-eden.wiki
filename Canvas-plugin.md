@@ -8,4 +8,4 @@ proc drawPicture2 : picture2 {
 };
 ```
 
-In order to assign a name to the canvas other than view_?, you can use the [createView]() function.
+In order to assign a name to the canvas other than `view_?`, you can use the [createView]() function.
