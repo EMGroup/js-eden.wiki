@@ -1,0 +1,9 @@
+
+Since we can have multiple canvases (as set up via the Views menu), we need to be able to draw to different canvases. In order to draw to a specific canvas, such as view_2, we should introduce a new picture observable, and a corresponding display agent:
+
+picture2 = [];
+
+proc drawPicture2 : picture2 {
+  CanvasHTML5_DrawPicture("view_2","picture2");
+};
+
