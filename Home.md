@@ -4,7 +4,7 @@ Basic documentation for the js-eden environment:
 * [Custom Plugins Tutorial](wiki/Custom-Plugin)
 * [Eden functions](wiki/Eden-Functions)
 * [Javascript API](wiki/Javascript-API)
-* [Canvas HTML5 Plugin](canvasplug)
+* [Canvas HTML5 Plugin](wiki/Canvas-Plugin)
 * [HTML View Plugin](htmlplug)
 * [Using the Symbol Viewer](symbolviewer)
 * [Eden Syntax](syntax)
