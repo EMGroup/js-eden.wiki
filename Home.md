@@ -1,7 +1,7 @@
 Basic documentation for the js-eden environment:
 
 * [Tutorials](tutorials)
-* [Eden Syntax Reference](syntax)
+* [Eden Syntax Reference](JS-Eden-Syntax-Reference)
 * [Configurable Options](options)
 * [Eden Library](wiki/Eden-Functions)
 * [The Canvas](wiki/Canvas-Plugin)
