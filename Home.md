@@ -9,3 +9,4 @@ Basic documentation for the js-eden environment:
 * [Using the Symbol Viewer](symbolviewer)
 * [Eden Syntax](syntax)
 * [Mixing Eden and Javascript](mixedenjs)
+* [Configurable Options](options)
