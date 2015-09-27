@@ -2,9 +2,9 @@ A collection of live tutorials are available to take you through all the feature
 
 # Getting Started
 ### Basic Definitions
-* Live Link: [Tutorial 1](http://jseden.dcs.warwick.ac.uk/nick/?views=none&include=tutorials/basic-defs.js-e)
+Link: [Tutorial 1](http://jseden.dcs.warwick.ac.uk/nick/?views=none&include=tutorials/basic-defs.js-e)
 
-`b = 4;
+```b = 4;
 c = 5;
 d = b + c;
-e is b + c;`
+e is b + c;```
