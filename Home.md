@@ -1,12 +1,14 @@
 Basic documentation for the js-eden environment:
 
-* [First Model Tutorial](firsttut)
+* [Tutorials](tutorials)
+* [Eden Syntax Reference](syntax)
+* [Configurable Options](options)
+* [Eden Library](wiki/Eden-Functions)
+* [Using the Symbol Viewer](symbolviewer)
+
+# Advanced
 * [Custom Plugins Tutorial](wiki/Custom-Plugin)
-* [Eden functions](wiki/Eden-Functions)
 * [Javascript API](wiki/Javascript-API)
 * [Canvas HTML5 Plugin](wiki/Canvas-Plugin)
 * [HTML View Plugin](htmlplug)
-* [Using the Symbol Viewer](symbolviewer)
-* [Eden Syntax](syntax)
 * [Mixing Eden and Javascript](mixedenjs)
-* [Configurable Options](options)
