@@ -1,6 +1,6 @@
 # Statements
 ## Modifying Observables
-* _observable_ **=** expression;
+* observable **=** expression;
 * observable **+=** expression;
 * observable **-=** expression;
 * observable **/=** expression;
@@ -13,4 +13,4 @@
 
 ## Triggered Actions
 * **proc** name : triggers { statements }
-** triggers are a list of observables
+Triggers are a list of observable names separated by commas. The name for the proc must be a valid observable name.
