@@ -1,6 +1,6 @@
 # Statements
 ## Modifying Observables
-* observable **=** expression;
+* _observable_ **=** expression;
 * observable **+=** expression;
 * observable **-=** expression;
 * observable **/=** expression;
