@@ -1,0 +1,21 @@
+# Searching for Things
+Several views have text boxes where you can type in some characters to limit the display to showing fewer observables.  Some characters have special meanings when they are written inside a search box.  The meaning of the special characters depends on the value of the user preference option called "Simplified searching".
+
+## Simplified Search Mode
+In simplified search mode:
+* A star (`*`) stands for zero or more missing characters.  The missing characters can be any characters.
+* A question mark (`?`) stands for exactly one missing character.
+* The word `or` can be used to search for two different things simultaneously, for example, `circle or ellipse`.
+
+There are no other special characters available.
+
+When a search term includes a star or a question mark then the observables must match the search term fully.  For example `E*s` will _not_ match `Ellipse` because `E*s` doesn't include anything that matches with the final _e_ character in `Ellipse`.  To find all observables whose names contain an _E_ and an _s_ you can add extra star characters, like `*E*s*`.
+
+When the search term doesn't contain any stars or question marks then things are simplified further still.  In this case JS-EDEN will usually assume that you meant to put a star before and a star after what you have written.
+
+##Complicated Search Mode
+Regular expression syntax is used when simplified searching is disabled.  This is a powerful search language involving many punctuation symbols that have special meanings.  Regular expressions are commonly found in programming languages and the Unix shell.  See https://developer.mozilla.org/en/docs/Web/JavaScript/Guide/Regular_Expressions for a list of the available special characters.
+
+##Case Sensitivity
+Searches are performed case sensitively when one of the search terms includes a capital letter, otherwise they are case insensitive.
+
