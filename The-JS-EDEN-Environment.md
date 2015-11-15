@@ -14,7 +14,7 @@ When a search term includes a star or a question mark then the observables must 
 When the search term doesn't contain any stars or question marks then things are simplified further still.  In this case JS-EDEN will usually assume that you meant to put a star before and a star after what you have written.
 
 ##Complicated Search Mode
-Regular expression syntax is used when simplified searching is disabled.  This is a powerful search language involving many punctuation symbols that have special meanings.  Regular expressions are commonly found in programming languages and the Unix shell.  See https://developer.mozilla.org/en/docs/Web/JavaScript/Guide/Regular_Expressions for a list of the available special characters.
+Regular expression syntax is used when simplified searching is disabled.  This is a powerful search language involving many punctuation symbols that have special meanings.  Regular expressions are commonly found in programming languages and the Unix shell.  See https://developer.mozilla.org/en/docs/Web/JavaScript/Guide/Regular_Expressions for a list of the available special characters.  Star and question mark are interpreted differently in regular expression mode.  For example, `ab*` means an _a_ followed by zero or more _bs_.  For a star or a question mark to match any character it is necessary to prefix it with a dot (which is also a special character).  For example, `ab.*` does match _ab_ followed by anything.
 
 ##Case Sensitivity
 Searches are performed case sensitively when one of the search terms includes a capital letter, otherwise they are case insensitive.
