@@ -1,5 +1,6 @@
 Basic documentation for the js-eden environment:
 
+* [Finding your way around the JS-EDEN environment](The-JS-EDEN-Environment)
 * [Tutorials](tutorials)
 * [Eden Syntax Reference](JS-Eden-Syntax-Reference)
 * [Configurable Options](options)
