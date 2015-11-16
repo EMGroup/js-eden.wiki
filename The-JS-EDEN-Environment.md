@@ -13,9 +13,11 @@ When a search term includes a star or a question mark then the observables must 
 
 When the search term doesn't contain any stars or question marks then things are simplified further still.  In this case JS-EDEN will usually assume that you meant to put a star before and a star after what you have written.
 
+### Origins
+Star and `OR` are available on Google search, though Google requires that you write the word `OR` in capital letters whereas in JS-EDEN it does not matter.  Star and question mark are available in Microsoft Access and some other database products such as library catalogues.  Star and question mark are also used at the command prompt in Microsoft Windows and Unix. See [Wikipedia](https://en.wikipedia.org/wiki/Wildcard_character) for further background information.
+
 ##Complicated Search Mode
-Regular expression syntax is used when simplified searching is disabled.  This is a powerful search language involving many punctuation symbols that have special meanings.  Regular expressions are commonly found in programming languages and the Unix shell.  See https://developer.mozilla.org/en/docs/Web/JavaScript/Guide/Regular_Expressions for a list of the available special characters.  Star and question mark are interpreted differently in regular expression mode.  For example, `ab*` means an _a_ followed by zero or more _bs_.  For a star or a question mark to match any character it is necessary to prefix it with a dot (which is also a special character).  For example, `ab.*` does match _ab_ followed by anything.
+Regular expression syntax is used when simplified searching is disabled.  This is a powerful search language involving many punctuation symbols that have special meanings.  Regular expressions are commonly found in programming languages and the Unix shell.  See https://developer.mozilla.org/en/docs/Web/JavaScript/Guide/Regular_Expressions for a list of the available special characters.  Star and question mark are interpreted differently in regular expression mode.  For example, `ab*` means an _a_ followed by zero or more _bs_.  For a star or a question mark to match any character it is necessary to prefix it with a dot (which is also a special character).  For example, `ab.*` does match _ab_ followed by anything.  Like JS-EDEN, Unix also supports both simple wildcards and regular expressions.
 
 ##Case Sensitivity
 Searches are performed case sensitively when one of the search terms includes a capital letter, otherwise they are case insensitive.
-
