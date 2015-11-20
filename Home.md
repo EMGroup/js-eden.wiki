@@ -7,6 +7,7 @@ Basic documentation for the js-eden environment:
 * [Eden Library](wiki/Eden-Functions)
 * [The Canvas](wiki/Canvas-Plugin)
 * [Using the Symbol Viewer](symbolviewer)
+* [The Import Command](The-Import-Command)
 
 # Advanced
 * [Custom Plugins Tutorial](wiki/Custom-Plugin)
