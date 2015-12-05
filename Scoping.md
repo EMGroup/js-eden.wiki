@@ -20,6 +20,13 @@ Despite the disadvantages given above, objects still have advantages and solve p
 
 These issues must be resolved to scale up, but the question is are there ways of doing so without backing ourselves into a corner with fixed ontologies?
 
+## Existing Solutions
+JS-Eden and its predecessor EDEN have had a variety of *solutions* to the object problem. A recent approach has been to use constructor functions and function generators which generate observables from a pattern described by that function. The function potentially being generated from an existing piece of script. However, this means a solidification of a pattern into a class that cannot easily be altered and is in a totally different form requiring an understanding of functions and requiring an understanding of the object being constructed.
+
+Another solution was the use of virtual agency. In simple terms this was namespacing where observables were specified in some context and then instantiated by automatically prepending all the observable names with some given string. You could shift the interpreter in and out of these different virtual agents, which meant you didn't always need to deal manually with this prepended part of an observable name. In essence, identical to something like C++ namespaces.
+
+A more recent approach is the use of JavaScript objects directly in JS-Eden. However, it was not (until very recently and with limitations) possible to give properties of the objects `is` definitions. It also, obviously, suffers from the "Problems with Object" identified previously.
+
 # Scoping Scripts
 A proposal, as implemented in the latest versions of JS-Eden, is to allow any existing script of definitions in the flat namespace to be scoped so that the context for the evaluation of those definitions is changed. This scoping is achieved by providing, temporarily, different definitions for some of the observables in the system and seeing what the consequences of that are on other observables that depend upon those changed.
 
@@ -30,4 +37,4 @@ There is no need for the modeller to know what dependencies are involved in aski
 The same observables may appear in many entirely different scopes depending upon their network of dependencies, so this resolves the cross-cutting concerns issue above. No explicit definition of what is and is not in an object is required, the content of a scope is entirely fluid. The namespace is still flat and yet arbitrary groupings can be pulled out of it to generate multiple instances by overriding an observable with multiple different values.
 
 # Limitations
-The key concern with scoping is that it is still insufficiently observable.
+The key concern with scoping is that it is still insufficiently observable. All of the intermediate observable values involved in asking the *what if?* question are hidden away from view.
