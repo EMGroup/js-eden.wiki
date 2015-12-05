@@ -1,0 +1,10 @@
+In many languages, or extensions to those languages, there is some notion of object. An object is a grouping of state along with associated actions to modify or access that state. This can be done in a class-based way, where the structure and contents of an object are defined by blueprint. Or it can be done in a prototype-based way where each object is based upon some exemplar but is not restricted by it. So why do we need objects? And how can this be done in JS-Eden?
+
+# Problems with Objects
+Underneath JS-Eden is JavaScript which provides a prototype-based object mechanism, and it is possible to leverage this within JS-Eden to some degree. However, whilst prototype-based objects are relatively flexible, they are still not entirely suited to Empirical Modelling activities because of the following:
+
+1. A classification needs to be made by the modeller, most likely at an early stage prior to fully understanding the problem.
+2. Cross-cutting concerns. It may prove difficult or impossible to neatly split definitions as belonging to one object or another. Forcing such organisation may be inappropriate.
+3. Complex hierarchies make observation more difficult not less.
+
+The last point requires more explanation because it goes against the very reason for having objects in the first place, which is to reduce the incomprehensibility of a vast single flat view of state.
