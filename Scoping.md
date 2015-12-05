@@ -8,3 +8,12 @@ Underneath JS-Eden is JavaScript which provides a prototype-based object mechani
 3. Complex hierarchies make observation more difficult not less.
 
 The last point requires more explanation because it goes against the very reason for having objects in the first place, which is to reduce the incomprehensibility of a vast single flat view of state.
+
+Organising state and action into a vast hierarchy of objects means that observation of that state is also restricted to observing objects and needing to know the path through the hierarchy to find what you are looking for. The arguments here are the same as those found in support of relational databases. It would be better if any view of the state could be supported rather than a single fixed view, as is possible using relational queries.
+
+# Benefits of Objects
+Despite the disadvantages given above, objects still have advantages and solve problems which (prior to scoping) the js-eden environment suffered from. Specifically:
+
+1. Rapid creation of similar entities.
+2. Shared and reusable code.
+
