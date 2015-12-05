@@ -16,4 +16,11 @@ Despite the disadvantages given above, objects still have advantages and solve p
 
 1. Rapid creation of similar entities.
 2. Shared and reusable code.
+3. Conflicting names in a vast flat namespace of symbols.
 
+These issues must be resolved to scale up, but the question is are there ways of doing so without backing ourselves into a corner with fixed ontologies?
+
+# Scoping Scripts
+A proposal, as implemented in the latest versions of JS-Eden, is to allow any existing script of definitions in the flat namespace to be scoped so that the context for the evaluation of those definitions is changed. This scoping is achieved by providing, temporarily, different definitions for some of the observables in the system and seeing what the consequences of that are on other observables that depend upon those changed.
+
+In this way you can ask questions such as: what would the value of `a` be if I changed `b` to X?
