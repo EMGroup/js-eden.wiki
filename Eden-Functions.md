@@ -1,5 +1,21 @@
 A library of useful functions is provided for Eden, many of which have been ported over from the older tkeden tool. However, not all functions in tkeden are available here (yet) and there are many which are specific to this javascript implementation. This page documents all core functions, some plugins such as Canvas provide many more functions and these are documented on the relevant plugin wiki page.
 
+### lib
+* [eager()](#eager) - Flip autocalc to process changes
+* [time()](#time) - Get current time in seconds since epoc
+* [writeln(msg)](#writeln) - Print console output
+* [apply(...)](#apply)
+* [forget(symbol)](#forget) - Delete observable, func or proc
+* [forgetAll(...)](#forgetAll) - Delete groups of observables
+* [error(msg)](#error) - Display an error message
+* [nameof(symbol) - Get name from symbol pointer or object
+* [todo(code)](#todo) - Execute code but do it later
+* [touch(...)](#touch) - Expire symbol pointer(s)
+* [doDefault(value, default)](#doDefault) - If value is undefined, return default
+* [include2(url)](#include2) - Include a file using new parser *DEPRECATED*
+* [execute2(code)](#execute2) - Execute a string as js-eden script using new parser
+* [agentFromFile(name, file, execute)](#agentFromFile)
+
 ### lib/core
 * [Object()](#Object) - Make an empty dictionary object
 * [Point(x,y)](#Point) - Make a Point object
