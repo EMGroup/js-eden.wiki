@@ -1,4 +1,4 @@
-As of version v1.1.0 it is possible to log in and save your scripts either as your own private model or to share with other users. This pages is a quick introduction to saving and loading your work on our servers, which requires you to log in with either a Google Mail account or a Twitter account.
+As of version v1.1.0 it is possible to log in and save your scripts either as your own private model or to share with other users. This page is a quick introduction to saving and loading your work on our servers, which requires you to log in with either a Google Mail account or a Twitter account.
 
 # Logging In
 When you go to a JS-Eden site, if it has a back-end project storage server, you will see a Login option in the top right corner:
