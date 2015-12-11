@@ -51,3 +51,10 @@ The "View History" option in the bottom right menu of the script view will list 
 For each version you may have a local undo/redo auto save history, this is stored in your browser and not on the server. To load a version, select it and click "Load".
 
 # Loading Versions with Import
+The usual `import` command in a script will load the latest official version, or if there is no official version it will load the latest public version. To load a specific named version of a script, use the `@` tag:
+
+```
+import my/agent/name@version1;
+```
+
+There are some special tags, namely `@latest` which will ignore official versions and bring in the most recent version.
