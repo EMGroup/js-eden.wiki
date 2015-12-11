@@ -62,4 +62,4 @@ There are some special tags, namely `@latest` which will ignore official version
 * `@default` - Same as no tag.
 * `@origin` - The first version, before first upload.
 * `@latest` - Most recent version, but can include your own private ones so is not consistent across all users.
-* `@OFFICIAL` - The most recent official version. Same as `@default` except if will fail if there are no official versions.
+* `@OFFICIAL` - The most recent official version. Same as `@default` except it will fail if there are no official versions.
