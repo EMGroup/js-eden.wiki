@@ -57,4 +57,9 @@ The usual `import` command in a script will load the latest official version, or
 import my/agent/name@version1;
 ```
 
-There are some special tags, namely `@latest` which will ignore official versions and bring in the most recent version.
+There are some special tags, namely `@latest` which will ignore official versions and bring in the most recent version. Generally, don't rely on this and use a specific version instead. Some other special tags are:
+
+* `@default` - Same as no tag.
+* `@origin` - The first version, before first upload.
+* `@latest` - Most recent version, but can include your own private ones so is not consistent across all users.
+* `@OFFICIAL` - The most recent official version. Same as `@default` except if will fail if there are no official versions.
