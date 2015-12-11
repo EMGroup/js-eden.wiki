@@ -40,3 +40,14 @@ By default your script versions are private, so check the box if you want to all
 Then click "Upload".
 
 # Viewing Versions
+A particular script may have many versions by many people and you can browse through all of these different versions and load a specific one. It is also possible to view all of your own auto-saves for changes you have made but not uploaded, these are shown in the same place:
+
+![](https://raw.githubusercontent.com/wiki/EMGroup/js-eden/images/jseden_pm_5.png)
+
+The "View History" option in the bottom right menu of the script view will list all versions available, including all your private versions, any official versions and any public versions made by other people:
+
+![](https://raw.githubusercontent.com/wiki/EMGroup/js-eden/images/jseden_pm_6.png)
+
+For each version you may have a local undo/redo auto save history, this is stored in your browser and not on the server. To load a version, select it and click "Load".
+
+# Loading Versions with Import
