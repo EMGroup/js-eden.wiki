@@ -25,3 +25,18 @@ Here you can explore a hierarchy of scripts. Those in bold are ones that are alr
 Usually, a particular project has a main script which brings in all the others and sets things up, along with a collection of sub scripts that can be seen by clicking on the little expand triangle. To load a project, usually bring in the main script by checking it.
 
 # Uploading a Script
+If you are logged in, you can make changes to any existing script and upload a new version of it. Similarly, you can create new scripts using the agent add button in the tab bar and upload those as a new project or part of a new project. To upload a script, right click on its tab to get:
+
+![](https://raw.githubusercontent.com/wiki/EMGroup/js-eden/images/jseden_pm_3.png)
+
+And click "Upload" to get this dialog:
+
+![](https://raw.githubusercontent.com/wiki/EMGroup/js-eden/images/jseden_pm_4.png)
+
+You do not have to enter a name for your version, but it makes it easier to refer to later if you do. Other people can then request to load specific versions of your script using a name instead of some automatically generated version number. You can upload multiple times with the same version name, the newest version with that name is the one that will be brought in automatically.
+
+By default your script versions are private, so check the box if you want to allow others to see your script.
+
+Then click "Upload".
+
+# Viewing Versions
