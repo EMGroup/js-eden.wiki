@@ -1,12 +1,23 @@
 A library of useful functions is provided for Eden, many of which have been ported over from the older tkeden tool. However, not all functions in tkeden are available here (yet) and there are many which are specific to this javascript implementation. This page documents all core functions, some plugins such as Canvas provide many more functions and these are documented on the relevant plugin wiki page.
 
+### lib/core
+* [Point(x,y)](#Point) - Make a Point object.
+* [createView](#createview) - Construct a new dialog view
+* [showView](#showView) - Make a hidden view visible
+* [hideView](#hideView)
+* [highlightView](#highlightView)
+* [stopHighlightView](#stopHighlightView)
+* [destroyView](#destroyView)
+* [moveView](#moveview) - Change position of view dialog
+* [resizeView](#resizeview) - Change size of view dialog
+
+### lib/math
 * [abs](#abs) - Absolute value
 * [acos](#acos) - Arc Cosine
 * [asin](#asin) - Arc Sine
 * [atan](#atan) - Arc Tan
 * [ceil](#ceil) - Ceiling
 * [cos](#cos) - Cosine
-* [createView](#createview) - Construct a new dialog view
 * [exp](#exp) - Exponent
 * [execute](#execute) - Execute a string of Eden script
 * [floor](#floor) - Floor
@@ -19,12 +30,10 @@ A library of useful functions is provided for Eden, many of which have been port
 * [includeSSI](#includessi) - Use server-side include of Eden scripts
 * [int](#int) - Convert string to int
 * [log](#log) - Logarithm
-* [moveView](#moveview) - Change position of view dialog
 * [pow](#pow) - Power
 * [rand](#rand) - Random number
 * [random](#random) - Random number (?)
 * [require](#require) - Specify a required plugin
-* [resizeView](#resizeview) - Change size of view dialog
 * [round](#round) - Round
 * [sin](#sin) - Sine
 * [sqrt](#sqrt) - Square Root
