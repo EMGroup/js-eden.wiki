@@ -30,35 +30,33 @@ A library of useful functions is provided for Eden, many of which have been port
 * [showObservables(...)](#showObservables) - Display an observable list view with specific configuration
 
 ### lib/math
-* [abs](#abs) - Absolute value
-* [acos](#acos) - Arc Cosine
-* [asin](#asin) - Arc Sine
-* [atan](#atan) - Arc Tan
-* [ceil](#ceil) - Ceiling
-* [cos](#cos) - Cosine
-* [exp](#exp) - Exponent
-* [execute](#execute) - Execute a string of Eden script
-* [floor](#floor) - Floor
-* [forget](#forget) - Delete an observable
-* [hideView](#hideview) - Hide a dialog
-* [html](#html) - Generate HTML output in a dialog
-* [include](#include) - Include another Eden script file
-* [include_css](#includecss) - Include CSS file
-* [include_js](#includejs) - Include Javascript file
-* [includeSSI](#includessi) - Use server-side include of Eden scripts
-* [int](#int) - Convert string to int
-* [log](#log) - Logarithm
-* [pow](#pow) - Power
-* [rand](#rand) - Random number
-* [random](#random) - Random number (?)
-* [require](#require) - Specify a required plugin
-* [round](#round) - Round
-* [sin](#sin) - Sine
-* [sqrt](#sqrt) - Square Root
-* [str](#str) - Convert to string
-* [tan](#tan) - Tangent
-* [time](#time) - Get current time
-* [writeln](#writeln) - Output status and console log
+* [roundDown(number, [precision])](#roundDown)
+* [roundUp(number, [precision])](#roundUp)
+* [roundMultiple(number, multiple)](#roundMultiple)
+* [abs(number)](#abs) - Absolute value
+* [acos(angle)](#acos) - Arc Cosine
+* [asin(angle)](#asin) - Arc Sine
+* [atan(angle)](#atan) - Arc Tan
+* [ceil(number)](#ceil) - Ceiling
+* [cos(angle)](#cos) - Cosine
+* [exp(number)](#exp) - Exponent
+* [floor(number)](#floor) - Floor
+* [ln(number)](#ln) - Log
+* [log(number, [base])](#log) - Logarithm
+* [max(value, [...])](#max) - Get maximum value from arguments or list
+* [min(value, [...])](#min) - Get minimum value from arguments or list
+* [mod(x, n)](#mod) - Modulus
+* [pow(power, value)](#pow) - Power
+* [randomBoolean([probability])](#randomBoolean)
+* [randomInteger(lower, upper)](#randomInteger)
+* [randomFloat(lower, upper)](#randomFloat)
+* [xorshiftRandomGenerator()](#xorshiftRandomGenerator)
+* [random()](#random) - Random number
+* [round(number, [precision])](#round) - Round
+* [sin(angle)](#sin) - Sine
+* [sqrt(number)](#sqrt) - Square Root
+* [sum(...)](#sum) - Sum all arguments or a list
+* [tan(angle)](#tan) - Tangent
 
 # <a id="abs"></a>abs(number)
 
