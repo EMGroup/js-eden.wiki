@@ -12,3 +12,16 @@ Clicking this will present you with the two login options:
 These open a new tab or window in which you have to authorise us to have access to your credentials. We only get access to your name and address (it tells you what we get). Clicking on "Allow" or an equivalent button takes you back to a very simple welcome screen. You can now close that tab and go back to JS-Eden which should show your name in the top right corner.
 
 # Browsing Projects
+In a script view window you can open up a script browser to see what is available on the project server. The interface is a bit limited at present. To do this, use the menu to the bottom right in the script view:
+
+![](https://raw.githubusercontent.com/wiki/EMGroup/js-eden/images/jseden_pm_1.png)
+
+Clicking browse agents will bring up a dialog:
+
+![](https://raw.githubusercontent.com/wiki/EMGroup/js-eden/images/jseden_pm_2.png)
+
+Here you can explore a hierarchy of scripts. Those in bold are ones that are already loaded into your browser somewhere. Those that are checked are already open in your script view as a tab, and you can check more of them before clicking "Add" to open those as well.
+
+Usually, a particular project has a main script which brings in all the others and sets things up, along with a collection of sub scripts that can be seen by clicking on the little expand triangle. To load a project, usually bring in the main script by checking it.
+
+# Uploading a Script
