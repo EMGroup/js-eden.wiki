@@ -58,6 +58,19 @@ A library of useful functions is provided for Eden, many of which have been port
 * [sum(...)](#sum) - Sum all arguments or a list
 * [tan(angle)](#tan) - Tangent
 
+### lib/clock
+* [setedenclock(symptr, milliseconds)](#setedenclock)
+* [removeedenclock(symptr)](#removeedenclock)
+
+### lib/list
+* [array(size, [initial])](#array) - Make a list of given size
+* [positionInList(value, list, [lowerbound, issorted])](#positionInList)
+* [reverse(list)](#reverse)
+* [search(value, list, compare, [lowerbound, issorted])](#search)
+* [sort(list, [function])](#sort)
+* [sublist(list, from, to)](#sublist)
+* [tail(list)](#tail)
+
 # <a id="abs"></a>abs(number)
 
 * number - Any floating point or integer value
