@@ -8,7 +8,7 @@ A library of useful functions is provided for Eden, many of which have been port
 * [forget(symbol)](#forget) - Delete observable, func or proc
 * [forgetAll(...)](#forgetAll) - Delete groups of observables
 * [error(msg)](#error) - Display an error message
-* [nameof(symbol) - Get name from symbol pointer or object
+* [nameof(symbol)](#nameOf) - Get name from symbol pointer or object
 * [todo(code)](#todo) - Execute code but do it later
 * [touch(...)](#touch) - Expire symbol pointer(s)
 * [doDefault(value, default)](#doDefault) - If value is undefined, return default
