@@ -71,6 +71,28 @@ A library of useful functions is provided for Eden, many of which have been port
 * [sublist(list, from, to)](#sublist)
 * [tail(list)](#tail)
 
+### lib/type
+* [char(value)](#char)
+* [int(value)](#int)
+* [charCode(value)](#charCode)
+* [str(value)](#str)
+* [type(value)](#type)
+* [isBoolean(value)](#isBoolean)
+* [isCallable(value)](#isCallable)
+* [isChar(value)](#isChar)
+* [isDefined(observable)](#isDefined)
+* [isValue(value)](#isValue)
+* [isFunc(value)](#isFunc)
+* [isInt(value)](#isInt)
+* [isList(value)](#isList)
+* [isNaN(value)](#isNaN)
+* [isNumber(value)](#isNumber)
+* [isObject(value)](#isObject)
+* [isPoint(value)](#isPoint)
+* [isPointer(value)](#isPointer)
+* [isProc(value)](#isProc)
+* [isString(value)](#isString)
+
 # <a id="abs"></a>abs(number)
 
 * number - Any floating point or integer value
