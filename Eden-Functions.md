@@ -116,6 +116,23 @@ A library of useful functions is provided for Eden, many of which have been port
 * [patch(name, func)](#patch)
 * [withAppendedItem(target, item)](#withAppendedItem)
 
+### lib/functional
+* [compose(func1,func2)](#compose)
+* [foldl(func, initial, list)](#foldl)
+* [foldr(func, initial, list)](#foldr)
+* [List(...)](#list)
+* [map(func, ...)](#map)
+* [mapPartial(func, ...)](#map)
+* [curry(func, ...)](#curry)
+* [partApply(func, ...)](#partApply)
+* [sequenceItoJ(low, high, ...)](#sequenceItoJ)
+* [sequenceN(low, ...)](#sequenceN)
+* [sequenceArithmetic(low, high, [...])](#sequenceArithmetic)
+* [sequenceArithmeticN(low, ...)](#sequenceArithmeticN)
+* [sequenceList(func, [...])](#sequenceList)
+* [sequencePrevious(func, init, ...)](#sequencePrevious)
+
+
 # <a id="abs"></a>abs(number)
 
 * number - Any floating point or integer value
