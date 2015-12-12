@@ -75,4 +75,6 @@ To inspect a value, when in inspect mode click on the observable. Click again to
 ## History
 When you edit a script, after a couple seconds of inactivity it will automatically make a local save of your work. You can use the *Undo* and *Redo* buttons to go back through your edits. The double undo and redo icons rewind to beginning or fast-forward to the most recent edit.
 
+NOTE: These autosaves are only in your browser!
+
 For more details on saving and loading your work, look at the "Storing Projects" page.
