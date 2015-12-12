@@ -71,3 +71,8 @@ Using the magnifying glass icon at the bottom of the script view, you can change
 ![](https://raw.githubusercontent.com/wiki/EMGroup/js-eden/images/jseden_sv_7.png)
 
 To inspect a value, when in inspect mode click on the observable. Click again to restore the observable name.
+
+## History
+When you edit a script, after a couple seconds of inactivity it will automatically make a local save of your work. You can use the *Undo* and *Redo* buttons to go back through your edits. The double undo and redo icons rewind to beginning or fast-forward to the most recent edit.
+
+For more details on saving and loading your work, look at the "Storing Projects" page.
