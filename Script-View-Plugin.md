@@ -37,3 +37,7 @@ To deactivate live editing, click on the star in the gutter.
 Each agent or component of a model should have its own little script kept in different tabs. The first default tab is intended as a scratch/play area, ideally once you know what components there might be you should create new tabs for each one. Use the "Add Agent" button:
 
 ![](https://raw.githubusercontent.com/wiki/EMGroup/js-eden/images/jseden_sv_9.png)
+
+This will display a dialog to enter a name:
+
+![](https://raw.githubusercontent.com/wiki/EMGroup/js-eden/images/jseden_sv_1.png)
