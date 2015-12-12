@@ -77,4 +77,4 @@ When you edit a script, after a couple seconds of inactivity it will automatical
 
 NOTE: These autosaves are only in your browser!
 
-For more details on saving and loading your work, look at the "Storing Projects" page.
+For more details on saving and loading your work, look at the [Storing Projects](Storing-Projects) page.
