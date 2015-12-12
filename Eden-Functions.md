@@ -107,6 +107,14 @@ A library of useful functions is provided for Eden, many of which have been port
 * [trim(string)](#trim)
 * [uppercase(string)](#uppercase)
 
+### lib/dynamic
+* [alias(newname, original)](#alias) - Allow an observable to be an alias for another
+* [definitionOf(observable)](#definitionOf) - Get the definition as a string
+* [definitionRHS(observable)](#definitionRHS) - Get definition expression
+* [isDependent(obs1,obs2)](#isDependent)
+* [isDependency(observable)](#isDependency)
+* [patch(name, func)](#patch)
+* [withAppendedItem(target, item)](#withAppendedItem)
 
 # <a id="abs"></a>abs(number)
 
