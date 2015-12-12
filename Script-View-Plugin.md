@@ -3,7 +3,7 @@ The script view plugin provides the primary and most sophisticated means of inpu
 ![](https://raw.githubusercontent.com/wiki/EMGroup/js-eden/images/script_view1.png)
 
 ## Entering Script
-When entering script into to text box, it will automatically highlight the syntax and show in the gutter (margin to the left) an error if you have entered something incorrectly. When you finish typing, if there is still an error indicated you can click on it to get details. The exact location of the error may be indicated by highlighting the word with red.
+When entering script into the text box, it will automatically highlight the syntax and show in the gutter (margin to the left) an error if you have entered something incorrectly. When you finish typing, if there is still an error indicated you can click on it to get details. The exact location of the error may be indicated by highlighting the word with red.
 
 ![](https://raw.githubusercontent.com/wiki/EMGroup/js-eden/images/jseden_sv_8.png)
 
@@ -12,6 +12,12 @@ Once there are no errors, you can execute individual lines of script by clicking
 
 ![](https://raw.githubusercontent.com/wiki/EMGroup/js-eden/images/jseden_sv_3.png)
 
-If the statement is a block or goes over multiple lines then all of those lines are highlighted in the gutter and all will be executed as a group. However, it is also possible to select several lines to be executed together. This is done by clicking and dragging the mouse in the gutter over each line, or by holding down the shift key whilst clicking in the gutter. A subsequent click on the selection with execute all selected lines:
+If the statement is a block or goes over multiple lines then all of those lines are highlighted in the gutter and all will be executed as a group. However, it is also possible to select several lines to be executed together. This is done by clicking and dragging the mouse in the gutter over each line, or by holding down the shift key whilst clicking in the gutter. A subsequent click on the selection will execute all selected lines:
 
 ![](https://raw.githubusercontent.com/wiki/EMGroup/js-eden/images/jseden_sv_4.png)
+
+To remove a selection, click and drag again or again use the shift key.
+
+In some cases you may wish to execute the entire script as one block, which also has the effect of turning that agent on (meaning that any `when` statements become active). To do this, right click on the tab at the top and select *Run (force)*.
+
+![](https://raw.githubusercontent.com/wiki/EMGroup/js-eden/images/jseden_sv_2.png)
