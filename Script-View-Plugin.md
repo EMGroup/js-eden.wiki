@@ -58,6 +58,13 @@ model/component/name
 ### Closing Tabs
 Either right click on the tab and select *Hide* or use the menu to the bottom right of the script view.
 
+### Browsing Agents
+The create agent dialogue also has a *Browse* button. This can also be accessed from the menu to the bottom right of the script view. Clicking this displays something like a file browser for exploring all agents in the system, including those located on the server.
+
+![](https://raw.githubusercontent.com/wiki/EMGroup/js-eden/images/jseden_pm_2.png)
+
+Those shown in bold are already loaded into your browser. Those with ticks are already open in a tab, and you can tick more before clicking *Add* to also open those in new tabs.
+
 ## Inspect Mode
 Using the magnifying glass icon at the bottom of the script view, you can change into an inspection mode that allows you to query what the value of any particular observable is currently. When in inspect mode you can also click on `import` paths to open that script in a new tab.
 
