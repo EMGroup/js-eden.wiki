@@ -7,4 +7,11 @@ When entering script into to text box, it will automatically highlight the synta
 
 ![](https://raw.githubusercontent.com/wiki/EMGroup/js-eden/images/jseden_sv_8.png)
 
+## Executing Script
+Once there are no errors, you can execute individual lines of script by clicking in the gutter to the left of the line:
 
+![](https://raw.githubusercontent.com/wiki/EMGroup/js-eden/images/jseden_sv_3.png)
+
+If the statement is a block or goes over multiple lines then all of those lines are highlighted in the gutter and all will be executed as a group. However, it is also possible to select several lines to be executed together. This is done by clicking and dragging the mouse in the gutter over each line, or by holding down the shift key whilst clicking in the gutter. A subsequent click on the selection with execute all selected lines:
+
+![](https://raw.githubusercontent.com/wiki/EMGroup/js-eden/images/jseden_sv_4.png)
