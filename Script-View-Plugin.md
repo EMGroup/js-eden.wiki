@@ -30,3 +30,10 @@ Holding the mouse down next to a line in the gutter will turn on *live editing*.
 This is especially useful for editing numbers to tweak something. Any numbers in the script on that line can be changed by holding the mouse down and dragging the number left (to decrease) or right (to increase). In combination with live editing this is a fast way to find the value you want.
 
 ![](https://raw.githubusercontent.com/wiki/EMGroup/js-eden/images/jseden_sv_6.png)
+
+To deactivate live editing, click on the star in the gutter.
+
+## The Agent Tabs
+Each agent or component of a model should have its own little script kept in different tabs. The first default tab is intended as a scratch/play area, ideally once you know what components there might be you should create new tabs for each one. Use the "Add Agent" button:
+
+![](https://raw.githubusercontent.com/wiki/EMGroup/js-eden/images/jseden_sv_9.png)
