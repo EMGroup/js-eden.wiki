@@ -93,6 +93,21 @@ A library of useful functions is provided for Eden, many of which have been port
 * [isProc(value)](#isProc)
 * [isString(value)](#isString)
 
+### lib/string
+* [edenCode(string)](#edenCode)
+* [concat(...)](#concat)
+* [lowercase(string)](#lowercase)
+* [RE(...)](#RE)
+* [positionOfRE(...)](#positionOfRE)
+* [escapeRE(string)](#escapeRE)
+* [replaceFirst(source, search, replacement)](#replaceFirst)
+* [substitute(...)](#substitute)
+* [substr(string, from, [to])](#substr)
+* [substringPosition(substr, target, [from])](#substringPosition)
+* [trim(string)](#trim)
+* [uppercase(string)](#uppercase)
+
+
 # <a id="abs"></a>abs(number)
 
 * number - Any floating point or integer value
