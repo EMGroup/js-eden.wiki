@@ -38,6 +38,19 @@ Each agent or component of a model should have its own little script kept in dif
 
 ![](https://raw.githubusercontent.com/wiki/EMGroup/js-eden/images/jseden_sv_9.png)
 
-This will display a dialog to enter a name:
+This will display a dialog to enter a new name, or the name of some existing agent that you wish to edit:
 
 ![](https://raw.githubusercontent.com/wiki/EMGroup/js-eden/images/jseden_sv_1.png)
+
+If the agent is already loaded in your browser it should appear in the drop-down list. A small icon to the right of the text box will indicate if the agent exists with one of the following icons:
+* Plus: No agent exists with that name, creates a new agent.
+* Pencil: Agent exists and is loaded so edit it.
+* Download: The agent exists on the server, it will be downloaded and edited.
+* Lock: The agent is already open in another tab, so will open as readonly in this one.
+* Cross: An invalid agent name.
+
+Agent names are like files names, but they cannot contain spaces. You can (and should!) uses forward slashes to create a hierarchy. For example
+
+```
+model/component/name
+```
