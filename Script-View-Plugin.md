@@ -61,6 +61,6 @@ Either right click on the tab and select *Hide* or use the menu to the bottom ri
 ## Inspect Mode
 Using the magnifying glass icon at the bottom of the script view, you can change into an inspection mode that allows you to query what the value of any particular observable is currently. When in inspect mode you can also click on `import` paths to open that script in a new tab.
 
-![](https://raw.githubusercontent.com/wiki/EMGroup/js-eden/images/jseden_sv_8.png)
+![](https://raw.githubusercontent.com/wiki/EMGroup/js-eden/images/jseden_sv_7.png)
 
 To inspect a value, when in inspect mode click on the observable. Click again to restore the observable name.
