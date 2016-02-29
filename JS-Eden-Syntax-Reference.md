@@ -1,4 +1,5 @@
 # Statements
+Note that in the latest versions of JS Eden, where a hand-crafted parser is being deployed, only one statement can be placed on the same line.
 ## Modifying Observables
 * observable **=** expression;
 * observable **+=** expression;
