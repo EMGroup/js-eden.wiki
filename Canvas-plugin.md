@@ -9,3 +9,5 @@ proc drawPicture2 : picture2 {
 ```
 
 In order to assign a name to the canvas other than `view_?`, you can use the [createView]() function.
+
+When you use multiple canvases in conjunction with mouse actions, you will find it useful to specify the canvas to which each mouse action applies. For this purpose, you can use the mouseView observable.
