@@ -6,6 +6,7 @@ Basic documentation for the js-eden environment:
 * [Using the Symbol Viewer](symbolviewer)
 * [The Import Command](The-Import-Command)
 * [Storing Projects](Storing-Projects)
+* [Environment Observables](Environment-Observables)
 * [Searching](The-JS-EDEN-Environment)
 
 # Advanced
