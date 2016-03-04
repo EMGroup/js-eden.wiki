@@ -1,6 +1,7 @@
 Basic documentation for the js-eden environment:
 
 * [Eden Library](wiki/Eden-Functions)
+* [Script View](Script-View-Plugin)
 * [The Canvas](wiki/Canvas-Plugin)
 * [Using the Symbol Viewer](symbolviewer)
 * [The Import Command](The-Import-Command)
