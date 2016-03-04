@@ -35,3 +35,37 @@ Each window on the screen, called a _view_, has many observables to control its 
 
 ### Symbol Lists
 * `_view_[name]_search_lang`
+
+## Input Devices
+
+### Mouse
+* `mouseDownZone`
+* `mouseButton`
+* `mouseButtons`
+* `mouseCapture`
+* `mouseCaptured`
+* `mouseContextMenuEnabled`
+* `mouseDoubleClicks`
+* `mouseDown`
+* `mouseDownView`
+* `mouseFollow`
+* `mousePosition`
+* `mousePressed`
+* `mouseUp`
+* `mouseWheel`
+* `mouseWheelEnabled`
+* `mouseWheelSpeed`
+* `mouseView`
+* `mouseX`
+* `mouseY`
+* `mouseZone`
+
+### Keyboard
+Only when the keyboard plugin is loaded, and the observables are only created after the key is pressed for the first time. Note that `*` is the key letter (capital) or digit number.
+
+* `key_pressed_Key*`
+* `key_pressed_Digit*`
+* `key_pressed_ArrowLeft`
+* `key_pressed_ArrowRight`
+* `key_pressed_ArrowDown`
+* `key_pressed_ArrowUp`
