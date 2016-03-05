@@ -69,3 +69,23 @@ Only when the keyboard plugin is loaded, and the observables are only created af
 * `key_pressed_ArrowRight`
 * `key_pressed_ArrowDown`
 * `key_pressed_ArrowUp`
+
+## Network and Arduino
+After importing plugins/network and/or plugins/arduino the following observables become available.
+
+### Network Remote
+* `network_connected` - A boolean set by the environment to indicate connection status
+* `network_address` - The host name or IP to connect to
+* `network_port` - Port number
+* `network_key` - Session key
+* `network_connect` - When set to true it will attempt to connect to the specified address and port
+* `network_error` - Set by the system when an error occurs
+
+### Arduino Device
+* `arduino_connected` - A boolean set to true when an arduino devices has been connected
+* `arduino_d*` - Where * is 0-13. These are the digital pins, you can write booleans or numbers between 0-255, or read boolean values if that pin is set as an input
+* `arduino_a*` - Where * is 0-5. These can be read with values between 0-1023 if these analog inputs are enabled
+* `arduino_input_d*` - Set a digital pin to be an input
+* `arduino_enabled_a*` - Enable an analog pin
+* `arduino_tone` - Allow one digital pin to be a tone, set this to the pin number
+* `arduino_servo_d9` - Make digital pin 9 a servo
