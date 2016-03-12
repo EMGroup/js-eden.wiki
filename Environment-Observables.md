@@ -6,28 +6,28 @@ In the observables listed below, * and and square brackets indicate some custom 
 Each window on the screen, called a _view_, has many observables to control its position, size and appearance. Some observables are common to all views, and others are specific to the type of view. Note that `[name]` refers to the view/windows name.
 
 ### All Views
-* `_view_[name]_title`
-* `_view_[name]_x`
-* `_view_[name]_y`
-* `_view_[name]_width`
-* `_view_[name]_height`
-* `_view_[name]_type`
+* `_view_[name]_title` - Set the string for the dialogs title
+* `_view_[name]_x` - X-Coordinate of window
+* `_view_[name]_y` - Y-Coordinate of window
+* `_view_[name]_width` - Width of window
+* `_view_[name]_height` - Height of window
+* `_view_[name]_type` - The kind of view this dialog is.
 * `_view_[name]_visibility`
 
 ### Script Views
-* `_view_[name]_agent`
-* `_view_[name]_showtabs`
-* `_view_[name]_script`
-* `_view_[name]_file`
-* `_view_[name]_override`
-* `_view_[name]_next`
-* `_view_[name]_prev`
-* `_view_[name]_showbuttons`
-* `_view_[name]_tabs`
-* `_view_[name]_zoom`
+* `_view_[name]_agent` - The currently displayed tab. This can be changed.
+* `_view_[name]_showtabs` - Boolean of whether to display agent tabs of not.
+* `_view_[name]_script` - A string or list of strings and symbol pointers that act as the script contents. 
+* `_view_[name]_file` - A file to load the content from.
+* `_view_[name]_override` - Deprecated.
+* `_view_[name]_next` - Deprecated.
+* `_view_[name]_prev` - Deprecated.
+* `_view_[name]_showbuttons` - Boolean to show bottom button bar or not.
+* `_view_[name]_tabs` - A list of all the open tabs. Can be changed.
+* `_view_[name]_zoom` - Increase or decrease font size, default is 1.
 
 ### Canvas Views
-* `_view_[name]_observable`
+* `_view_[name]_observable` - The name of the observable containing the picture contents.
 * `_view_[name]_background_colour`
 * `_view_[name]_zoom`
 * `_view_[name]_canvas_right`
@@ -40,24 +40,24 @@ Each window on the screen, called a _view_, has many observables to control its 
 
 ### Mouse
 * `mouseDownZone`
-* `mouseButton`
-* `mouseButtons`
+* `mouseButton` - Name of mouse button being pressed.
+* `mouseButtons` - Which mouse buttons are being pressed.
 * `mouseCapture`
 * `mouseCaptured`
-* `mouseContextMenuEnabled`
+* `mouseContextMenuEnabled` - Allow right click context menu on a canvas
 * `mouseDoubleClicks`
-* `mouseDown`
-* `mouseDownView`
+* `mouseDown` - Point object containing location of mouse click.
+* `mouseDownView` - The name of the dialog where the mouse was clicked.
 * `mouseFollow`
-* `mousePosition`
-* `mousePressed`
-* `mouseUp`
+* `mousePosition` - Point object containing current mouse position.
+* `mousePressed` - Boolean of whether the mouse is pressed.
+* `mouseUp` - Point object containing location of mouse release.
 * `mouseWheel`
 * `mouseWheelEnabled`
 * `mouseWheelSpeed`
 * `mouseView`
-* `mouseX`
-* `mouseY`
+* `mouseX` - Current X-Coordinate of mouse.
+* `mouseY` - Current Y-Coordinate of mouse.
 * `mouseZone`
 
 ### Keyboard
