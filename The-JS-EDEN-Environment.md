@@ -1,3 +1,11 @@
+# Using the Search
+
+The title bar search box, you can find all sorts of things about a model, the environment and other scripts or models that people have made. It is also possible to search through other peoples scripts to find examples to use in your own project.
+
+## Selector Search
+
+
+# Old notes
 # Searching for Things
 Several views have text boxes where you can type in some characters to limit the display to showing fewer observables.  Some characters have special meanings when they are written inside a search box.  The meaning of the special characters depends on the value of the user preference option called "Simplified searching".
 
