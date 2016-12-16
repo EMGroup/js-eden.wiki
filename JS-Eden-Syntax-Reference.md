@@ -13,13 +13,13 @@ T' -> T'' { + T'' | - T'' | // T''}
 T'' -> T''' { * T''' | / T''' | % T''' | ^ T'''}
 ```
 ```
-T''' -> F E'''''
+T''' -> FACTOR E'''''
 ```
 ```
 T'''' -> TA E''''''
 ```
 ```
-F ->
+FACTOR ->
     ( EXPRESSION ) |
     - FACTOR |
     number |
@@ -36,6 +36,9 @@ F ->
     * FACTOR |
     ! FACTOR |
     PRIMARY
+```
+```
+PRIMARY -> observable {\{ EXPRESSION \}} PRIMARY' | ` EXPRESSION ` PRIMARY'
 ```
 ```
 STATEMENT''	->
