@@ -1,6 +1,15 @@
 # JS-Eden Grammar
 
 ```
+EXPRESSION -> T { && T | || T }
+```
+```
+SCOPEDEXP ->
+    EXPRESSION with SCOPE |
+    EXPRESSION :: SCOPE |
+    EXPRESSION
+```
+```
 E''''' -> # | epsilon
 ```
 ```
@@ -91,6 +100,9 @@ ELIST -> EXPRESSION ELIST' | epsilon
 ```
 ```
 ELIST' -> , EXPRESSION ELIST' | epsilon
+```
+```
+ACTION -> observable : OLIST ACTIONBODY
 ```
 ```
 STATEMENT''	->
