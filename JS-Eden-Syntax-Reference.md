@@ -41,6 +41,13 @@ FACTOR ->
 PRIMARY -> observable {\{ EXPRESSION \}} PRIMARY' | ` EXPRESSION ` PRIMARY'
 ```
 ```
+PRIMARY' ->
+    ( ELIST ) PRIMARY''
+    | . PRIMARY
+    | [ EXPRESSION ] PRIMARY'''
+    | PRIMARY''''
+```
+```
 STATEMENT''	->
     is EXPRESSION |
     in EXPRESSION .. EXPRESSION |
