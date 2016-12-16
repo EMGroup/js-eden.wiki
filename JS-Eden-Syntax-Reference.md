@@ -161,6 +161,7 @@ IMPORT''' -> noexec IMPORT''' | force IMPORT''' | create IMPORT''' |
     ;
 ```
 ### List Operations
+These should be deprecated as not fitting with the language.
 ```
 INSERT -> LVALUE , EXPRESSION , EXPRESSION ;
 DELETE -> LVALUE , EXPRESSION ;
@@ -168,10 +169,12 @@ APPEND -> LVALUE , EXPRESSION ;
 SHIFT -> LVALUE ;
 ```
 ### Wait
+Wait cannot be used in a proc or func. The expression must return a number of milliseconds, any other type will fail at run-time.
 ```
 WAIT -> EXPRESSION ;
 ```
 ### Lvalue
+Left-hand-side of a statement can be an observable, a pointer dereference or a backticks combined with list indices.
 ```
 LVALUE ->
     observable LVALUE'' |
