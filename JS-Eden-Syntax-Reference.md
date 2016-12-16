@@ -102,6 +102,12 @@ ELIST -> EXPRESSION ELIST' | epsilon
 ELIST' -> , EXPRESSION ELIST' | epsilon
 ```
 ```
+OLIST -> observable OLIST'
+```
+```
+OLIST' -> , observable OLIST' | epsilon
+```
+```
 ACTION -> observable : OLIST FUNCBODY
 ```
 ```
