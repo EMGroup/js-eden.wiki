@@ -64,6 +64,20 @@ PRIMARY''' ->
 SCOPE -> ( SCOPE' ) | SCOPE'
 ```
 ```
+SCOPE' ->
+    observable is EXPRESSION SCOPE'''
+    observable in EXPRESSION SCOPE'''
+    observable = EXPRESSION SCOPE'''
+```
+```
+SCOPE''' ->
+    .. EXPRESSION SCOPE'' |
+    SCOPE''
+```
+```
+SCOPE'' -> , SCOPE' | epsilon
+```
+```
 SCOPEPATTERN -> observable {[ EXPRESSION ]}
 ```
 ```
