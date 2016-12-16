@@ -115,7 +115,8 @@ DO' ->
 ```
 ### Switch
 ```
-SWITCH -> ( EXPRESSION ) SCRIPT
+SWITCH -> ( EXPRESSION ) \{ SCRIPT \}
+CASE -> STRING : | NUMBER : | CHARACTER :
 ```
 ### Func
 ```
@@ -129,6 +130,14 @@ WHEN' ->
     with SCOPE |
     :: SCOPE |
     epsilon
+```
+### Import
+```
+IMPORT -> name IMPORT'
+IMPORT' -> / IMPORT | IMPORT''
+IMPORT'' -> enabled IMPORT'' | disabled IMPORT'' | local IMPORT'' |
+    remote IMPORT'' | rebase IMPORT'' | readonly IMPORT'' |
+    ;
 ```
 ### Lvalue
 ```
