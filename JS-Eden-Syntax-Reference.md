@@ -103,6 +103,16 @@ IF' -> else STATEMENT | epsilon
 ```
 WHILE -> ( EXPRESSION ) STATEMENT
 ```
+### Do
+```
+DO ->
+    CODESELECTOR DO';
+    \{ SCRIPT \} DO';
+DO' ->
+    with SCOPE
+    | :: SCOPE
+    | epsilon
+```
 ### When
 ```
 WHEN -> ( EXPRESSION ) STATEMENT WHEN'
