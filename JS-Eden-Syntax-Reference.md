@@ -4,6 +4,12 @@
 E''''' -> # | epsilon
 ```
 ```
+E'''''' ->
+    ? EXPRESSION : EXPRESSION |
+    if EXPRESSION else EXPRESSION |
+    epsilon
+```
+```
 T -> T' { < T' | <= T' | > T' | >= T' | == T' | != T' }
 ```
 ```
@@ -79,6 +85,12 @@ SCOPE'' -> , SCOPE' | epsilon
 ```
 ```
 SCOPEPATTERN -> observable {[ EXPRESSION ]}
+```
+```
+ELIST -> EXPRESSION ELIST' | epsilon
+```
+```
+ELIST' -> , EXPRESSION ELIST' | epsilon
 ```
 ```
 STATEMENT''	->
