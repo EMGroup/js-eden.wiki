@@ -1,38 +1,27 @@
 # JS-Eden Grammar
 
+### Expressions
 ```
 EXPRESSION -> T { && T | || T }
-```
-```
 SCOPEDEXP ->
     EXPRESSION with SCOPE |
     EXPRESSION :: SCOPE |
     EXPRESSION
-```
-```
 E''''' -> # | epsilon
-```
-```
 E'''''' ->
     ? EXPRESSION : EXPRESSION |
     if EXPRESSION else EXPRESSION |
     epsilon
 ```
+### Terms
 ```
 T -> T' { < T' | <= T' | > T' | >= T' | == T' | != T' }
-```
-```
 T' -> T'' { + T'' | - T'' | // T''}
-```
-```
 T'' -> T''' { * T''' | / T''' | % T''' | ^ T'''}
-```
-```
 T''' -> FACTOR E'''''
-```
-```
 T'''' -> TA E''''''
 ```
+### Factor
 ```
 FACTOR ->
     ( EXPRESSION ) |
@@ -52,68 +41,54 @@ FACTOR ->
     ! FACTOR |
     PRIMARY
 ```
+### Primary (symbol)
 ```
 PRIMARY -> observable {\{ EXPRESSION \}} PRIMARY' | ` EXPRESSION ` PRIMARY'
-```
-```
 PRIMARY' ->
     ( ELIST ) PRIMARY''
     | . PRIMARY
     | [ EXPRESSION ] PRIMARY'''
     | epsilon
-```
-```
 PRIMARY'' ->
     ( ELIST ) PRIMARY''
     | [ EXPRESSION ] PRIMARY''
     | epsilon
-```
-```
 PRIMARY''' ->
     . PRIMARY
     | ( ELIST ) PRIMARY''
     | [ EXPRESSION ] PRIMARY''
     | epsilon
 ```
+### Scope (with)
 ```
 SCOPE -> ( SCOPE' ) | SCOPE'
-```
-```
 SCOPE' ->
     observable is EXPRESSION SCOPE'''
     observable in EXPRESSION SCOPE'''
     observable = EXPRESSION SCOPE'''
-```
-```
 SCOPE''' ->
     .. EXPRESSION SCOPE'' |
     SCOPE''
-```
-```
 SCOPE'' -> , SCOPE' | epsilon
-```
-```
 SCOPEPATTERN -> observable {[ EXPRESSION ]}
 ```
+### Expression List
 ```
 ELIST -> EXPRESSION ELIST' | epsilon
-```
-```
 ELIST' -> , EXPRESSION ELIST' | epsilon
 ```
+### Observable List
 ```
 OLIST -> observable OLIST'
-```
-```
 OLIST' -> , observable OLIST' | epsilon
 ```
+### Proc
 ```
 ACTION -> observable : OLIST FUNCBODY
 ```
+### When
 ```
 WHEN -> ( EXPRESSION ) STATEMENT WHEN'
-```
-```
 WHEN' ->
     with SCOPE |
     :: SCOPE |
