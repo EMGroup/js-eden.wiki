@@ -24,7 +24,7 @@ FACTOR ->
     - FACTOR |
     number |
     string |
-    << OBSERVABLE string OBSERVABLE |
+    << observable string observable |
     boolean |
     character |
     JAVASCRIPT |
@@ -62,6 +62,9 @@ PRIMARY''' ->
 ```
 ```
 SCOPE -> ( SCOPE' ) | SCOPE'
+```
+```
+SCOPEPATTERN -> OBSERVABLE {[ EXPRESSION ]}
 ```
 ```
 STATEMENT''	->
