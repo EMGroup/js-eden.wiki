@@ -113,6 +113,15 @@ DO' ->
     | :: SCOPE
     | epsilon
 ```
+### Switch
+```
+SWITCH -> ( EXPRESSION ) SCRIPT
+```
+### Function
+```
+FUNCTION -> observable FUNCBODY
+FUNCBODY -> \{ PARAS LOCALS SCRIPT \}
+```
 ### When
 ```
 WHEN -> ( EXPRESSION ) STATEMENT WHEN'
