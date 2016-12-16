@@ -2,11 +2,11 @@
 
 ### Expressions
 ```
-EXPRESSION -> T { && T | || T }
-SCOPEDEXP ->
-    EXPRESSION with SCOPE |
-    EXPRESSION :: SCOPE |
-    EXPRESSION
+EXPRESSION ->
+    EBASE with SCOPE |
+    EBASE :: SCOPE |
+    EBASE
+EBASE -> T { && T | || T }
 E''''' -> # | epsilon
 E'''''' ->
     ? EXPRESSION : EXPRESSION |
