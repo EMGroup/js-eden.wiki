@@ -62,16 +62,13 @@ PRIMARY''' ->
     | epsilon
 ```
 ### Scope (with)
-Specification of scope overrides.
+Specification of scope overrides. Note that only "in" should support RANGE, the other two should be "EXPRESSION" but need to be range for backward compatibility.
 ```
 SCOPE -> ( SCOPE' ) | SCOPE'
 SCOPE' ->
-    observable is EXPRESSION SCOPE'''
-    | observable in EXPRESSION SCOPE'''
-    | observable = EXPRESSION SCOPE'''
-SCOPE''' ->
-    .. EXPRESSION SCOPE''
-    | SCOPE''
+    observable is RANGE SCOPE''
+    | observable in RANGE SCOPE''
+    | observable = RANGE SCOPE''
 SCOPE'' -> , SCOPE' | epsilon
 SCOPEPATTERN -> observable {[ EXPRESSION ]}
 ```
