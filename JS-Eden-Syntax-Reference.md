@@ -3,15 +3,15 @@ Note that the use of { and } means repeat this bit until it no longer matches. A
 ### Expressions
 ```
 EXPRESSION ->
-    EBASE with SCOPE |
-    EBASE :: SCOPE |
-    EBASE
+    EBASE with SCOPE
+    | EBASE :: SCOPE
+    | EBASE
 EBASE -> T { && T | || T }
 E''''' -> # | epsilon
 E'''''' ->
-    ? EXPRESSION : EXPRESSION |
-    if EXPRESSION else EXPRESSION |
-    epsilon
+    ? EXPRESSION : EXPRESSION
+    | if EXPRESSION else EXPRESSION
+    | epsilon
 ```
 ### Terms
 These are the binary operators organised by precedence.
@@ -25,22 +25,22 @@ T''' -> FACTOR E'''''
 Unary operators, literals or a primary.
 ```
 FACTOR ->
-    ( EXPRESSION ) |
-    - FACTOR |
-    number |
-    string |
-    << observable\n string \nobservable |
-    boolean |
-    character |
-    JAVASCRIPT |
-    $ # |
-    $ number |
-    [ ELIST ] |
-    & LVALUE |
-    @ |
-    * FACTOR |
-    ! FACTOR |
-    PRIMARY
+    ( EXPRESSION )
+    | - FACTOR
+    | number
+    | string
+    | << observable\n string \nobservable
+    | boolean
+    | character
+    | JAVASCRIPT
+    | $ #
+    | $ number
+    | [ ELIST ]
+    | & LVALUE
+    | @
+    | * FACTOR
+    | ! FACTOR
+    | PRIMARY
 ```
 ### Primary
 Right-hand-side use of an observable or backticks, and list indices or function calls.
@@ -67,11 +67,11 @@ Specification of scope overrides.
 SCOPE -> ( SCOPE' ) | SCOPE'
 SCOPE' ->
     observable is EXPRESSION SCOPE'''
-    observable in EXPRESSION SCOPE'''
-    observable = EXPRESSION SCOPE'''
+    | observable in EXPRESSION SCOPE'''
+    | observable = EXPRESSION SCOPE'''
 SCOPE''' ->
-    .. EXPRESSION SCOPE'' |
-    SCOPE''
+    .. EXPRESSION SCOPE''
+    | SCOPE''
 SCOPE'' -> , SCOPE' | epsilon
 SCOPEPATTERN -> observable {[ EXPRESSION ]}
 ```
@@ -113,8 +113,8 @@ FOR ->
     ( STATEMENT'_OPT ; EXPRESSION_OPT ; STATEMENT'_OPT ) STATEMENT
     | ( observable in RANGE ) STATEMENT
 RANGE ->
-    EXPRESSION .. EXPRESSION |
-    EXPRESSION
+    EXPRESSION .. EXPRESSION
+    | EXPRESSION
 STATEMENT'_OPT -> STATEMENT' | epsilon
 EXPRESSION_OPT -> EXPRESSION | epsilon
 ```
@@ -122,7 +122,7 @@ EXPRESSION_OPT -> EXPRESSION | epsilon
 ```
 DO ->
     CODESELECTOR DO';
-    \{ SCRIPT \} DO';
+    | \{ SCRIPT \} DO';
 DO' ->
     with SCOPE
     | :: SCOPE
@@ -145,18 +145,18 @@ FUNCBODY -> \{ PARAS LOCALS SCRIPT \}
 ```
 WHEN -> ( EXPRESSION ) STATEMENT WHEN'
 WHEN' ->
-    with SCOPE |
-    :: SCOPE |
-    epsilon
+    with SCOPE
+    | :: SCOPE
+    | epsilon
 ```
 ### Import
 ```
 IMPORT -> name IMPORT'
 IMPORT' -> / IMPORT | IMPORT''
 IMPORT'' ->
-    @ name IMPORT''' |
-    @ number IMPORT''' |
-    IMPORT'''
+    @ name IMPORT'''
+    | @ number IMPORT'''
+    | IMPORT'''
 IMPORT''' -> noexec IMPORT''' | force IMPORT''' | create IMPORT''' |
     refresh IMPORT''' | rebase IMPORT''' |
     ;
@@ -178,9 +178,9 @@ WAIT -> EXPRESSION ;
 Left-hand-side of a statement can be an observable, a pointer dereference or a backticks combined with list indices.
 ```
 LVALUE ->
-    observable LVALUE'' |
-    * PRIMARY LVALUE' |
-    ` EXPRESSION ` LVALUE'
+    observable LVALUE''
+    | * PRIMARY LVALUE'
+    | ` EXPRESSION ` LVALUE'
 LVALUE' -> [ EXPRESSION ] LVALUE' | . observable LVALUE' | epsilon
 LVALUE'' ->
     \{ EXPRESSION \} LVALUE''
