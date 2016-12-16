@@ -115,6 +115,8 @@ FOR ->
 RANGE ->
     EXPRESSION .. EXPRESSION |
     EXPRESSION
+STATEMENT'_OPT -> STATEMENT' | epsilon
+EXPRESSION_OPT -> EXPRESSION | epsilon
 ```
 ### Do
 ```
@@ -132,7 +134,7 @@ DO' ->
 This can only be used inside procs and funcs. Default and break can also be used with this.
 ```
 SWITCH -> ( EXPRESSION ) \{ SCRIPT \}
-CASE -> STRING : | NUMBER : | CHARACTER :
+CASE -> string : | number : | character :
 ```
 ### Func
 ```
