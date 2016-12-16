@@ -82,6 +82,14 @@ ELIST' -> , EXPRESSION ELIST' | epsilon
 OLIST -> observable OLIST'
 OLIST' -> , observable OLIST' | epsilon
 ```
+### Declarations
+```
+PARAS -> para OLIST ; PARAS | epsilon
+LOCALS ->
+    auto OLIST ; LOCALS
+    | local OLIST ; LOCALS
+    | epsilon
+```
 ### Proc
 ```
 ACTION -> observable : OLIST FUNCBODY
