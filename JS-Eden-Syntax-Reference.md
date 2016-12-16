@@ -144,6 +144,11 @@ IMPORT'' -> enabled IMPORT'' | disabled IMPORT'' | local IMPORT'' |
 INSERT -> LVALUE , EXPRESSION , EXPRESSION ;
 DELETE -> LVALUE , EXPRESSION ;
 APPEND -> LVALUE , EXPRESSION ;
+SHIFT -> LVALUE ;
+```
+### Wait
+```
+WAIT -> EXPRESSION ;
 ```
 ### Lvalue
 ```
@@ -200,4 +205,9 @@ STATEMENT''	->
     ++ |
     -- |
     ( ELIST )
+```
+### Scripts
+```
+NAMEDSCRIPT -> observable \{ SCRIPT \}
+SCRIPT -> STATEMENT SCRIPT | epsilon
 ```
