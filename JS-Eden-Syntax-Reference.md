@@ -142,7 +142,37 @@ LVALUE'' ->
     | observable LVALUE''
     | epsilon
 ```
+### Statement
 ```
+STATEMENT ->
+    { SCRIPT } |
+    when WHEN |
+    proc ACTION |
+    func FUNCTION |
+    action NAMEDSCRIPT |
+    for FOR |
+    while WHILE |
+    switch SWITCH |
+    case CASE |
+    default : |
+    if IF |
+    return EOPT ; |
+    continue ; |
+    break ; |
+    ? CODESELECTOR ; |
+    insert INSERT |
+    delete DELETE |
+    append APPEND |
+    shift SHIFT |
+    require REQUIRE |
+    after AFTER |
+    import IMPORT |
+    LVALUE STATEMENT'' ; |
+    local LOCALS ; |
+    auto LOCALS ; |
+    wait EXPRESSION ; |
+    epsilon
+STATEMENT' -> LVALUE STATEMENT''
 STATEMENT''	->
     is EXPRESSION |
     in EXPRESSION .. EXPRESSION |
