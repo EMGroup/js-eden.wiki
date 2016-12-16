@@ -20,7 +20,6 @@ T -> T' { < T' | <= T' | > T' | >= T' | == T' | != T' }
 T' -> T'' { + T'' | - T'' | // T''}
 T'' -> T''' { * T''' | / T''' | % T''' | ^ T'''}
 T''' -> FACTOR E'''''
-T'''' -> TA E''''''
 ```
 ### Factor
 Unary operators, literals or a primary.
