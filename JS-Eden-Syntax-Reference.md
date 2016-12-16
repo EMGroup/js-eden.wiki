@@ -64,7 +64,7 @@ PRIMARY''' ->
 SCOPE -> ( SCOPE' ) | SCOPE'
 ```
 ```
-SCOPEPATTERN -> OBSERVABLE {[ EXPRESSION ]}
+SCOPEPATTERN -> observable {[ EXPRESSION ]}
 ```
 ```
 STATEMENT''	->
