@@ -45,7 +45,23 @@ PRIMARY' ->
     ( ELIST ) PRIMARY''
     | . PRIMARY
     | [ EXPRESSION ] PRIMARY'''
-    | PRIMARY''''
+    | epsilon
+```
+```
+PRIMARY'' ->
+    ( ELIST ) PRIMARY''
+    | [ EXPRESSION ] PRIMARY''
+    | epsilon
+```
+```
+PRIMARY''' ->
+    . PRIMARY
+    | ( ELIST ) PRIMARY''
+    | [ EXPRESSION ] PRIMARY''
+    | epsilon
+```
+```
+SCOPE -> ( SCOPE' ) | SCOPE'
 ```
 ```
 STATEMENT''	->
