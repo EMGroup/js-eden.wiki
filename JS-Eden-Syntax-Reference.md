@@ -94,6 +94,15 @@ LOCALS ->
 ```
 ACTION -> observable : OLIST FUNCBODY
 ```
+### If
+```
+IF -> ( EXPRESSION ) STATEMENT IF'
+IF' -> else STATEMENT | epsilon
+```
+### While
+```
+WHILE -> ( EXPRESSION ) STATEMENT
+```
 ### When
 ```
 WHEN -> ( EXPRESSION ) STATEMENT WHEN'
