@@ -103,6 +103,15 @@ IF' -> else STATEMENT | epsilon
 ```
 WHILE -> ( EXPRESSION ) STATEMENT
 ```
+### For
+```
+FOR ->
+    ( STATEMENT'_OPT ; EXPRESSION_OPT ; STATEMENT'_OPT ) STATEMENT
+    | ( observable in RANGE ) STATEMENT
+RANGE ->
+    EXPRESSION .. EXPRESSION |
+    EXPRESSION
+```
 ### Do
 ```
 DO ->
@@ -195,7 +204,7 @@ STATEMENT ->
 STATEMENT' -> LVALUE STATEMENT''
 STATEMENT''	->
     is EXPRESSION |
-    in EXPRESSION .. EXPRESSION |
+    in RANGE |
     = EXPRESSION |
     += EXPRESSION |
     -= EXPRESSION |
