@@ -1,5 +1,5 @@
 # JS-Eden Grammar
-
+Note that the use of { and } means repeat this bit until it no longer matches. Actual brackets are escaped with a slash. Same goes for | (although currently this is not used in the language).
 ### Expressions
 ```
 EXPRESSION ->
