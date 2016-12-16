@@ -117,7 +117,7 @@ DO' ->
 ```
 SWITCH -> ( EXPRESSION ) SCRIPT
 ```
-### Function
+### Func
 ```
 FUNCTION -> observable FUNCBODY
 FUNCBODY -> \{ PARAS LOCALS SCRIPT \}
@@ -129,6 +129,18 @@ WHEN' ->
     with SCOPE |
     :: SCOPE |
     epsilon
+```
+### Lvalue
+```
+LVALUE ->
+    observable LVALUE'' |
+    * PRIMARY LVALUE' |
+    ` EXPRESSION ` LVALUE'
+LVALUE' -> [ EXPRESSION ] LVALUE' | . observable LVALUE' | epsilon
+LVALUE'' ->
+    \{ EXPRESSION \} LVALUE''
+    | observable LVALUE''
+    | epsilon
 ```
 ```
 STATEMENT''	->
