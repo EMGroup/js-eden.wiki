@@ -102,7 +102,16 @@ ELIST -> EXPRESSION ELIST' | epsilon
 ELIST' -> , EXPRESSION ELIST' | epsilon
 ```
 ```
-ACTION -> observable : OLIST ACTIONBODY
+ACTION -> observable : OLIST FUNCBODY
+```
+```
+WHEN -> ( EXPRESSION ) STATEMENT WHEN'
+```
+```
+WHEN' ->
+    with SCOPE |
+    :: SCOPE |
+    epsilon
 ```
 ```
 STATEMENT''	->
