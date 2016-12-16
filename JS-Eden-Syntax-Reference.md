@@ -29,12 +29,12 @@ FACTOR ->
     - FACTOR |
     number |
     string |
-    << observable string observable |
+    << observable\n string \nobservable |
     boolean |
     character |
     JAVASCRIPT |
     $ # |
-    $ NUMBER |
+    $ number |
     [ ELIST ] |
     & LVALUE |
     @ |
