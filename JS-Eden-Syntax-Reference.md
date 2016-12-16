@@ -14,6 +14,7 @@ E'''''' ->
     epsilon
 ```
 ### Terms
+These are the binary operators organised by precedence.
 ```
 T -> T' { < T' | <= T' | > T' | >= T' | == T' | != T' }
 T' -> T'' { + T'' | - T'' | // T''}
@@ -22,6 +23,7 @@ T''' -> FACTOR E'''''
 T'''' -> TA E''''''
 ```
 ### Factor
+Unary operators, literals or a primary.
 ```
 FACTOR ->
     ( EXPRESSION ) |
@@ -41,7 +43,8 @@ FACTOR ->
     ! FACTOR |
     PRIMARY
 ```
-### Primary (symbol)
+### Primary
+Right-hand-side use of an observable or backticks, and list indices or function calls.
 ```
 PRIMARY -> observable {\{ EXPRESSION \}} PRIMARY' | ` EXPRESSION ` PRIMARY'
 PRIMARY' ->
@@ -60,6 +63,7 @@ PRIMARY''' ->
     | epsilon
 ```
 ### Scope (with)
+Specification of scope overrides.
 ```
 SCOPE -> ( SCOPE' ) | SCOPE'
 SCOPE' ->
@@ -104,6 +108,7 @@ IF' -> else STATEMENT | epsilon
 WHILE -> ( EXPRESSION ) STATEMENT
 ```
 ### For
+The _OPT means optional.
 ```
 FOR ->
     ( STATEMENT'_OPT ; EXPRESSION_OPT ; STATEMENT'_OPT ) STATEMENT
@@ -122,7 +127,10 @@ DO' ->
     | :: SCOPE
     | epsilon
 ```
+### Selector
+
 ### Switch
+This can only be used inside procs and funcs. Default and break can also be used with this.
 ```
 SWITCH -> ( EXPRESSION ) \{ SCRIPT \}
 CASE -> STRING : | NUMBER : | CHARACTER :
@@ -144,8 +152,12 @@ WHEN' ->
 ```
 IMPORT -> name IMPORT'
 IMPORT' -> / IMPORT | IMPORT''
-IMPORT'' -> enabled IMPORT'' | disabled IMPORT'' | local IMPORT'' |
-    remote IMPORT'' | rebase IMPORT'' | readonly IMPORT'' |
+IMPORT'' ->
+    @ name IMPORT''' |
+    @ number IMPORT''' |
+    IMPORT'''
+IMPORT''' -> noexec IMPORT''' | force IMPORT''' | create IMPORT''' |
+    refresh IMPORT''' | rebase IMPORT''' |
     ;
 ```
 ### List Operations
