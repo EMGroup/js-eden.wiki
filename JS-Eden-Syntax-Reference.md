@@ -139,6 +139,12 @@ IMPORT'' -> enabled IMPORT'' | disabled IMPORT'' | local IMPORT'' |
     remote IMPORT'' | rebase IMPORT'' | readonly IMPORT'' |
     ;
 ```
+### List Operations
+```
+INSERT -> LVALUE , EXPRESSION , EXPRESSION ;
+DELETE -> LVALUE , EXPRESSION ;
+APPEND -> LVALUE , EXPRESSION ;
+```
 ### Lvalue
 ```
 LVALUE ->
