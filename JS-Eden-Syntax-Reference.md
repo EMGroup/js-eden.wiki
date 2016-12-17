@@ -3,12 +3,11 @@ Note that the use of { and } means repeat this bit until it no longer matches. A
 ### Expressions
 ```
 EXPRESSION ->
-    EBASE with SCOPE
-    | EBASE :: SCOPE
-    | EBASE
-EBASE -> T { && T | || T }
-E''''' -> # | epsilon
-E'''''' ->
+    TERM with SCOPE
+    | TERM :: SCOPE
+    | TERM
+E -> # | epsilon
+E' ->
     ? EXPRESSION : EXPRESSION
     | if EXPRESSION else EXPRESSION
     | epsilon
@@ -16,10 +15,12 @@ E'''''' ->
 ### Terms
 These are the binary operators organised by precedence.
 ```
-T -> T' { < T' | <= T' | > T' | >= T' | == T' | != T' }
-T' -> T'' { + T'' | - T'' | // T''}
-T'' -> T''' { * T''' | / T''' | % T''' | ^ T'''}
-T''' -> FACTOR E'''''
+TERM -> T { && T | || T }
+T -> T' E'
+T' -> T'' { < T'' | <= T'' | > T'' | >= T'' | == T'' | != T'' }
+T'' -> T''' { + T''' | - T''' | // T'''}
+T''' -> T'''' { * T'''' | / T'''' | % T'''' | ^ T''''}
+T'''' -> FACTOR E
 ```
 ### Factor
 Unary operators, literals or a primary.
