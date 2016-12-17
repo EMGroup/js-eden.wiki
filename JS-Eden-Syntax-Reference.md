@@ -227,9 +227,42 @@ STATEMENT''	->
     ++ |
     -- |
     ( ELIST )
+
+STATRESTRICTED ->
+    { SCRIPT } |
+    for FOR |
+    while WHILE |
+    switch SWITCH |
+    case CASE |
+    default : |
+    if IF |
+    return EOPT ; |
+    continue ; |
+    break ; |
+    ? CODESELECTOR ; |
+    insert INSERT |
+    delete DELETE |
+    append APPEND |
+    shift SHIFT |
+    LVALUE STATRESTRICTED'' ; |
+    local LOCALS ; |
+    auto LOCALS ; |
+    epsilon
+STATRESTRICTED' -> LVALUE STATRESTRICTED''
+STATRESTRICTED''	->
+    in RANGE |
+    = EXPRESSION |
+    += EXPRESSION |
+    -= EXPRESSION |
+    /= EXPRESSION |
+    *= EXPRESSION |
+    ++ |
+    -- |
+    ( ELIST )
 ```
 ### Scripts
 ```
 NAMEDSCRIPT -> observable \{ SCRIPT \}
 SCRIPT -> STATEMENT SCRIPT | epsilon
+SCRIPTRESTRICTED -> STATRESTRICTED SCRIPTRESTRICTED | epsilon
 ```
