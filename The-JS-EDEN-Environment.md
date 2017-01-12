@@ -1,9 +1,31 @@
 # Using the Search
 
-The title bar search box, you can find all sorts of things about a model, the environment and other scripts or models that people have made. It is also possible to search through other peoples scripts to find examples to use in your own project.
+The title bar search box, you can find all sorts of things about a model, the environment and other scripts or models that people have made. It is also possible to search through other peoples scripts to find examples to use in your own project. The syntax for searching is similar to CSS selectors, if you are familiar with these.
 
 ## Selector Search
+### Names
+You can search for something by its name just by using its name directly. This will do an exact match:
+````
+myobservable
+```
 
+Or you can include a * to match anything and find all named things that fit a pattern:
+```
+my*
+*observable
+```
+
+For more advanced users, a regular expression can be used to match names:
+```
+/^my[abc]+$/
+```
+
+### Hash Tags
+Observables, scripts and all kinds of statement can have an associated documentation comment that includes hashtags. Similarly, projects as a whole have hashtags and can also be searched for using them.
+```
+#library
+#mytag
+```
 
 # Old notes
 # Searching for Things
