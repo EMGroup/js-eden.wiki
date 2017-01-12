@@ -50,13 +50,13 @@ Searchable statements, observables and projects all have various attributes that
 
 Note that using `.comment` without any bracket parameter means "does it have this attribute", ie. only match statements that have a comment.
 
-By default the comparison is equality if a parameter is given, but some attributes are numeric or can otherwise be compared in other ways such as with `<`, `>`, `<=`, `>=`, `!=` and `~=`. A few attributes such as `.depends` and `title` have a default of `~=` meaning "contains" rather than equals (this would be the same as `=*some string*`).
+By default the comparison is equality if a parameter is given, but some attributes are numeric or can otherwise be compared in other ways such as with `<`, `>`, `<=`, `>=`, `!=` and `~=`. A few attributes such as `.depends` and `title` have a default of `~=` meaning "contains" rather than equals (this would be the same as `=*some string*` for `title`).
 ```
 .date(<5/01/2017)
 .lines(>1)
 ```
 
-Some attributes also accept lists of values to check against:
+Most attributes also accept lists of values to check against:
 ```
 .depends(x,y,z)
 ```
