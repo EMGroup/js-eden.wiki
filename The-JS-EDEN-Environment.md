@@ -96,6 +96,36 @@ Normal attributes are static and directly associated with a particular element. 
 * `:not`  -  Same as matches except it inverts the result, it must not match.
 * `:age`  -  Relative age, the parameter can be `<5s`, `>5s`, `>5m`, `>5m 10s`, `<20days`, for example.
 
+### Structure
+Structural queries allow you to ask for all statements that are a child/parent/sibling of some other statement. This allows you to navigate nested script blocks, filtering your results based upon where they are in the structure.
+
+Direct child of:
+```
+start > my*
+```
+
+The example above asks to find all statements with a name matching `my*` the are direct children of a (script) statement with the name matching `start`.
+
+Indirect child of:
+```
+myscript >> #x
+```
+
+Using `>>` denotes indirect child of some other statement. In the above case, find statements with `#x` that are somewhere inside a statement called `myscript`. This explores deep into nested blocks of script.
+
+Direct parent of:
+```
+floor* <
+```
+
+The above means return statements that are the direct parent of any statements with a name matching `floor*`. This is useful to find out what script(s) contain certain definitions or statements.
+
+Indirect parent of:
+```
+car* << :root
+```
+Using `<<` returns all parents, direct or indirect. In the example, it returns all root scripts that contain some statement with a name matching `car*`. In practice this will result in a list of projects that define something to do with `car`.
+
 # Old notes
 # Searching for Things
 Several views have text boxes where you can type in some characters to limit the display to showing fewer observables.  Some characters have special meanings when they are written inside a search box.  The meaning of the special characters depends on the value of the user preference option called "Simplified searching".
