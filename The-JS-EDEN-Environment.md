@@ -1,6 +1,8 @@
 # Using the Search
 
-The title bar search box, you can find all sorts of things about a model, the environment and other scripts or models that people have made. It is also possible to search through other peoples scripts to find examples to use in your own project. The syntax for searching is similar to CSS selectors, if you are familiar with these.
+With the title bar search box, you can find all sorts of things about a model, the environment and other scripts or models that people have made. It is also possible to search through other peoples scripts to find examples to use in your own project. The syntax for searching is similar to CSS selectors, if you are familiar with these.
+
+Many other search boxes exist in the environment that also take the same search syntax, as does the `do` command.
 
 ## Selector Search
 ### Names
@@ -26,6 +28,54 @@ Observables, scripts and all kinds of statement can have an associated documenta
 #library
 #mytag
 ```
+
+As with names, `*` can be used to match any partial tag.
+```
+#lib*
+```
+
+And a regular expression may also be used with hashtags.
+```
+#/^step[0-9]+/
+```
+
+### Attributes
+Searchable statements, observables and projects all have various attributes that can be searched for, such as `type` which is the kind of statement or thing that it is. Attributes can be queried as follows:
+```
+.type(when)
+.type(is)
+#sometag.type(function)
+.comment
+```
+
+Note that using `.comment` without any bracket parameter means "does it have this attribute", ie. only match statements that have a comment.
+
+By default the comparison is equality if a parameter is given, but some attributes are numeric or can otherwise be compared in other ways such as with `<`, `>`, `<=`, `>=`, `!=` and `~=`. A few attributes such as `.depends` and `title` have a default of `~=` meaning "contains" rather than equals (this would be the same as `=*some string*`).
+```
+.date(<5/01/2017)
+.lines(>1)
+```
+
+Some attributes also accept lists of values to check against:
+```
+.depends(x,y,z)
+```
+
+Available attributes are:
+* .name  -  Same as directly searching by name except it can take a comma separated list of names to match.
+* .type  -  The kind of statement: is, assign, when, func, proc, if, for, script and more. Can also be a list.
+* .id  -  The exact and unique id string for a statement. Can be a list.
+* .datatype  -  The expected return type of any expression: number, boolean, list, string, unknown.
+* .lines  -  Number of lines.
+* .depends  -  What this statement depends upon (uses in its expression). Can be a list of patterns.
+* .time  -  Same a date, accepts some date/time string and an optional comparison type.
+* .date  -  Same as time.
+* .title  -  Some statements have a title, projects always do. This takes a string to match.
+* .author  -  Projects and some statements have a known author, pattern match this.
+* .version  -  Only works on projects directly.
+* .comment  -  If the statement has a comment. If a parameter is given then it pattern matches against it.
+
+### Pseudo Properties
 
 # Old notes
 # Searching for Things
