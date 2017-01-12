@@ -15,6 +15,7 @@ Or you can include a * to match anything and find all named things that fit a pa
 ```
 my*
 *observable
+my*ble
 ```
 
 For more advanced users, a regular expression can be used to match names:
@@ -62,20 +63,38 @@ Most attributes also accept lists of values to check against:
 ```
 
 Available attributes are:
-* .name  -  Same as directly searching by name except it can take a comma separated list of names to match.
-* .type  -  The kind of statement: is, assign, when, func, proc, if, for, script and more. Can also be a list.
-* .id  -  The exact and unique id string for a statement. Can be a list.
-* .datatype  -  The expected return type of any expression: number, boolean, list, string, unknown.
-* .lines  -  Number of lines.
-* .depends  -  What this statement depends upon (uses in its expression). Can be a list of patterns.
-* .time  -  Same a date, accepts some date/time string and an optional comparison type.
-* .date  -  Same as time.
-* .title  -  Some statements have a title, projects always do. This takes a string to match.
-* .author  -  Projects and some statements have a known author, pattern match this.
-* .version  -  Only works on projects directly.
-* .comment  -  If the statement has a comment. If a parameter is given then it pattern matches against it.
+* `.name`  -  Same as directly searching by name except it can take a comma separated list of names to match.
+* `.type`  -  The kind of statement: is, assign, when, func, proc, if, for, script and more. Can also be a list.
+* `.id`  -  The exact and unique id string for a statement. Can be a list.
+* `.datatype`  -  The expected return type of any expression: number, boolean, list, string, unknown.
+* `.lines`  -  Number of lines.
+* `.depends`  -  What this statement depends upon (uses in its expression). Can be a list of patterns.
+* `.time`  -  Same a date, accepts some date/time string and an optional comparison type.
+* `.date`  -  Same as time.
+* `.title`  -  Some statements have a title, projects always do. This takes a string to match.
+* `.author`  -  Projects and some statements have a known author, pattern match this.
+* `.version`  -  Only works on projects directly.
+* `.comment`  -  If the statement has a comment. If a parameter is given then it pattern matches against it.
 
 ### Pseudo Properties
+
+Normal attributes are static and directly associated with a particular element. Pseudo properties however, are dynamic in nature and depend upon the context of the element. These properties are dynamic state or calculated attributes, but are otherwise similar to normal attributes with respect to parameters and comparisons, only the start with a `:` instead of a `.`.
+
+* `:line`  -  Calculate its source line number relative to its direct parent node and compare.
+* `:determines`  -  If the statement is active and determines a list of other statements.
+* `:first`  -  If it is the first statement in a block. No parameter.
+* `:last`  -  If it is the last statement in a block. No parameter.
+* `:nth`  -  If it is the n-th statement in a block. Parameter is a number (starting at 1) and an optional comparison.
+* `:unexecuted`  -  Matches statements that have not been executed yet. No parameter.
+* `:executed`  -  Matches statements that have been executed. No parameter.
+* `:active`  -  Matches statements that correspond or are identical to the current definition of an observable.
+* `:value`  -  Calculates the statements resulting value and compares.
+* `:root`  -  Match statements that have no parent. No parameter.
+* `:project`  -  Match only the project script. No parameter.
+* `:remote`  -  Match only remote statements, this excludes the project and everything in it. No parameter.
+* `:matches`  -  Allows a list of additional selector queries to be tested.
+* `:not`  -  Same as matches except it inverts the result, it must not match.
+* `:age`  -  Relative age, the parameter can be `<5s`, `>5s`, `>5m`, `>5m 10s`, `<20days`, for example.
 
 # Old notes
 # Searching for Things
