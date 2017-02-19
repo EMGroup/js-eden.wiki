@@ -3,6 +3,9 @@ For version 2 of the environment, you can find documentation within the environm
 
 http://jseden.dcs.warwick.ac.uk/construit-v2.0/?q=%23documentation
 
+## Developers
+* [Eden Syntax Reference](JS-Eden-Syntax-Reference)
+
 # Version 1
 
 * [Eden Library](wiki/Eden-Functions)
