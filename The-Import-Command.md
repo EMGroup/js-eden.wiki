@@ -1,3 +1,5 @@
+> Note: This page refers to version 1 of the environment. Version 2 still has an `import` command but it only takes a selector as an argument instead of an agent path. Documentation for version 2 can be found within the environment.
+
 To include other resources (scripts describing agents and components of your model) into your environment you need to use the `import` command. The basic behaviour of this command is to find a version of the requested agent, load it, execute, activate it and finally give you access to any actions it has defined. Your script will wait until this process is finished before continuing (by default). However, there are a number of ways it can search for a version of the agent and also many ways it can be loaded.
 
 # Import Paths
