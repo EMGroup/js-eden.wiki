@@ -1,4 +1,9 @@
-Basic documentation for the js-eden environment:
+# Version 2
+For version 2 of the environment, you can find documentation within the environment at the following URL or by using the search box in the menu bar:
+
+http://jseden.dcs.warwick.ac.uk/construit-v2.0/?q=%23documentation
+
+# Version 1
 
 * [Eden Library](wiki/Eden-Functions)
 * [Script View](Script-View-Plugin)
@@ -9,7 +14,7 @@ Basic documentation for the js-eden environment:
 * [Environment Observables](Environment-Observables)
 * [Searching](The-JS-EDEN-Environment)
 
-# Advanced
+## Advanced
 * [Eden Syntax Reference](JS-Eden-Syntax-Reference)
 * [Configurable Options](options)
 * [Custom Plugins Tutorial](wiki/Custom-Plugin)
