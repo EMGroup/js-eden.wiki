@@ -7,3 +7,5 @@ Yes, you need to put the script or a call to the script in the *start* script. U
 ### What language is this similar to?
 The closest would be C, or JavaScript without objects. The main control structures are as in C/JavaScript and the `when` construct is like a JavaScript event handler or the Scratch `when` block. Dependency with `is` is closest to a spreadsheet formula.
 
+### Can I make a mobile app with this?
+Not yet, but there is a mobile version of the site so Construals can be used on a phone or tablet.
